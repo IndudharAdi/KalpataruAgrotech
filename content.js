@@ -238,7 +238,7 @@ export const pages = {
       h2: "The founders",
       people: [
         { n: "Gurunath B. N.", role: "Co-founder and Partner", d: "Gurunath runs businesses in land development, hospitality and FMCG distribution, and owns agricultural land. At Kalpataru Agrotech he leads the business side: partnerships, operations and local networks.", photo: "founderA" },
-        { n: "Arjun A. B.", role: "Co-founder and Partner", d: "Arjun holds a Bachelor of Business Administration and a Diploma in Electronics and Communication, and works as a designer. He previously worked in defence aerospace and technology, and leads product design and technology for SafeDays.", photo: "founderB" },
+        { n: "Arjun A. B.", role: "Co-founder and Partner", d: "Arjun holds a Bachelor of Business Administration and works as a designer. He previously worked in defence aerospace and technology, and leads product design and technology for SafeDays.", photo: "founderB" },
       ],
     },
   },
